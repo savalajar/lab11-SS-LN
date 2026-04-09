@@ -5,9 +5,32 @@ calculator.py
 One function per operation, in order.
 """
 # First example
+
+import math
+
 def add(a, b): 
-    pass
-# Hello World
+    return a + b
+
+def subtract(a, b):
+    return a - b
+
+def multiply(a, b):
+    return a * b
+
+def divide(a, b):
+    if a == 0:
+        raise ZeroDivisionError("Cannot divide by zero")
+    return a / b
+
+def logarithm(a, b):
+    if a <= 0 or a == 1:
+        raise ValueError("Invalid base for logarithm")
+    if b <= 0:
+        raise ValueError("Cannot take log of a non-positive number")
+    return math.log(b, a)
+
+def exponent(a, b):
+    return a ** b
 
 
 
