@@ -39,7 +39,7 @@ class TestCalculator(unittest.TestCase):
         self.assertEqual(logarithm(2, 8), 3)
         self.assertEqual(logarithm(3, 9), 2)
 
-    def test_log_invalid_arguement(self):
+    def test_log_invalid_argument(self):
         with self.assertRaises(ValueError):
             logarithm(10, -1)
 
