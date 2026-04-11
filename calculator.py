@@ -1,3 +1,10 @@
+
+#https://github.com/savalajar/lab11-SS-LN.git
+
+#partner 1: Saurav Savalajkar
+#partner 2: Luana Navarro
+
+
 """
 calculator.py
 - Defines functions used to create a simple calculator
@@ -21,25 +28,25 @@ def hypotenuse(a, b):
 def add(a, b): 
     return a + b
 
-def subtract(a, b):
+def sub(a, b):
     return a - b
 
-def multiply(a, b):
+def mul(a, b):
     return a * b
 
-def divide(a, b):
+def div(a, b):
     if a == 0:
         raise ZeroDivisionError("Cannot divide by zero")
     return a / b
 
-def logarithm(a, b):
+def log(a, b):
     if a <= 0 or a == 1:
         raise ValueError("Invalid base for logarithm")
     if b <= 0:
         raise ValueError("Cannot take log of a non-positive number")
     return math.log(b, a)
 
-def exponent(a, b):
+def exp(a, b):
     return a ** b
 
 
