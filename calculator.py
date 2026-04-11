@@ -1,6 +1,5 @@
 
 #https://github.com/savalajar/lab11-SS-LN.git
-
 #partner 1: Saurav Savalajkar
 #partner 2: Luana Navarro
 
