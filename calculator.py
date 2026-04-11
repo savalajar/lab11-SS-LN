@@ -19,7 +19,7 @@ def square_root(a):
             raise ValueError("Cannot take square root of a negative number")
         return math.sqrt(a)
     except ValueError as e:
-    raise e
+        raise e
 
 def hypotenuse(a, b):
     return math.hypot(a, b)
