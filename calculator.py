@@ -1,4 +1,3 @@
-
 #https://github.com/savalajar/lab11-SS-LN.git
 #partner 1: Saurav Savalajkar
 #partner 2: Luana Navarro
@@ -13,12 +12,13 @@ One function per operation, in order.
 # First example
 
 import math
+
 def square_root(a):
     try:
         if a < 0:
             raise ValueError("Cannot take square root of a negative number")
         return math.sqrt(a)
-    except ValueError: as e:
+    except ValueError as e:
     raise e
 
 def hypotenuse(a, b):
